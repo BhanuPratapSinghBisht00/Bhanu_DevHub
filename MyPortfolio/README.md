@@ -5,7 +5,7 @@ A custom, recruiter-focused, responsive portfolio built with HTML5, CSS3 and van
 ## 1. Run locally
 
 1. Extract the ZIP.
-2. Open the `vishal-kumar-portfolio` folder in VS Code.
+2. Open the `Bhanu-Pratap-Singh-Bisht-portfolio` folder in VS Code.
 3. Double-click `index.html` or right-click it and choose Open with your preferred browser.
 4. For realistic hosting tests, use the VS Code Live Server extension (optional), or if Python is already installed, run `python -m http.server 8000` from the project folder and open http://localhost:8000/. On Windows, `py -m http.server 8000` is another option.
 
@@ -18,7 +18,7 @@ The site works without a server for normal browsing. Local file URLs can restric
 | Professional email | Edit `email` in `js/config.js`. Use an email you want displayed publicly. |
 | LinkedIn and GitHub | Paste your actual full public profile URLs into `linkedin` and `github`. |
 | Profile photograph | Place your own professional, appropriately cropped JPEG or WebP in `assets/images/`; set `photo` to its relative path. Suggested size 640 × 560 or 800 × 700, ideally under 150 KB. |
-| Resume | Put the genuine PDF at `assets/resume/Vishal-Kumar-Resume.pdf`; set `resumeAvailable: true`. |
+| Resume | Put the genuine PDF at `assets/resume/Bhanu-Pratap-Singh-Bisht-Resume.pdf`; set `resumeAvailable: true`. |
 | Public project links | Under `projects` in `js/config.js`, use real public repository and demo URLs only. Leave confidential links blank. |
 | Site address | Set `siteUrl` to your actual published absolute homepage URL, ending in a slash. Follow SEO steps below. |
 | Professional content | Update the relevant semantic sections of `index.html` whenever experience, skills or projects change. |
@@ -46,11 +46,11 @@ Hosting has not been performed. These instructions use the platforms' static dep
 
 ### GitHub Pages (recommended)
 
-1. Sign in to your personal GitHub account and select **New repository**. Name it `vishal-kumar-portfolio` and choose Public if you are comfortable publishing the source code and professional information.
+1. Sign in to your personal GitHub account and select **New repository**. Name it `Bhanu-Pratap-Singh-Bisht-portfolio` and choose Public if you are comfortable publishing the source code and professional information.
 2. Open the repository, choose **Add file → Upload files**, then drag the contents of the extracted project folder (not the outer folder) into the upload area. Commit to the default branch. Ensure `index.html` is at the repository root, alongside `css`, `js`, and `assets`.
 3. Open **Settings → Pages**.
 4. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-5. After deployment completes, open the URL shown in Pages settings. A project site typically uses `https://YOUR-USERNAME.github.io/vishal-kumar-portfolio/`.
+5. After deployment completes, open the URL shown in Pages settings. A project site typically uses `https://YOUR-USERNAME.github.io/Bhanu-Pratap-Singh-Bisht-portfolio/`.
 6. Set the real URL in the SEO settings below, commit the changes and verify the updated site.
 
 Official: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site and https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
