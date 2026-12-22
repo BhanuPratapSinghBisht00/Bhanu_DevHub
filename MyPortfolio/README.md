@@ -1,4 +1,4 @@
-# Vishal Kumar — Full Stack Software Developer Portfolio
+# Bhanu Pratap Singh Bisht — Full Stack Software Developer Portfolio
 
 A custom, recruiter-focused, responsive portfolio built with HTML5, CSS3 and vanilla ECMAScript. No runtime frameworks, package manager, build system, database, third-party scripts, paid services, or API keys are required.
 
